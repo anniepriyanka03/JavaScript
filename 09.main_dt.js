@@ -1,0 +1,9 @@
+// Number = 10,10.5
+// String ="10","Hello","29.03"
+//Boolean =true,false
+//Undefined = let x; //don't know what datatype 
+//Null = null
+//Object = {name:"Annie"} (key-value pairs)
+//Array = [1,2,3]
+let num_string="21";
+let num=Number(num_string);

@@ -1,0 +1,8 @@
+let marks = 85;
+if(marks>=90){
+    console.log("Grade: A");
+}else if(marks>=80 && marks<90){
+    console.log("Grade: B");
+}else{
+    console.log("Grade: C");
+}
